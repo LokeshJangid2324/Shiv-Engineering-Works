@@ -3,8 +3,6 @@ import { businessDetails } from "../firebase-config.js";
 import { collection, getDocs, query, where, limit } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 
 document.addEventListener("DOMContentLoaded", () => {
-  const loader = document.getElementById("pageLoader");
-  window.addEventListener("load", () => setTimeout(() => loader?.classList.add("loader-hidden"), 5000));
   window.addEventListener("load", function () {
   const loader = document.getElementById("loader");
 
