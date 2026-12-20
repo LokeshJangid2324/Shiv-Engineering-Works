@@ -2,18 +2,6 @@ import { db } from "../firebase.js";
 import { businessDetails } from "../firebase-config.js";
 import { collection, getDocs, query, where, limit } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 
-document.addEventListener("DOMContentLoaded", () => {
-  window.addEventListener("load", function () {
-  const loader = document.getElementById("loader");
-
-  if (loader) {
-    loader.classList.add("hide");
-
-    setTimeout(() => {
-      loader.remove();
-    }, 5000);
-  }
-});
   document.getElementById("year") && (document.getElementById("year").textContent = new Date().getFullYear());
   const toggle = document.getElementById("menuToggle");
   toggle?.addEventListener("click", () => document.getElementById("mainNav")?.classList.toggle("nav-open"));
